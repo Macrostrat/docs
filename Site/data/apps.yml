@@ -105,6 +105,15 @@ apps:
     blurb: Macrostrat's data in R, for analysis and plotting.
     uses: A client for the v2 API, covering columns, units, maps and definitions.
 
+  - id: geosmand
+    name: GeOsmAnd
+    kind: app
+    status: active
+    url: https://github.com/Ogrueb/GeOsmAnd
+    by: Owen Gruebmeyer
+    blurb: Offline geologic maps for OsmAnd, with text descriptions and images.
+    uses: Macrostrat's map units, faults, and columns, built into offline map files.
+
   # Light integrations
 
   - id: mindat
