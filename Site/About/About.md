@@ -10,7 +10,7 @@ status: draft
 
 ## Platform
 
-Macrostrat began as a research database supporting _macrostratigraphy_, a [novel approach](/about/scientific-approach) to quantifying the rock record at scale. Since then, the system has grown into a comprehensive platform for geologic data, an evolution which we continue with the [Version 2](/about/version-2) effort. Its development is centered at the Macrostrat lab at the University of Wisconsin–Madison.
+Macrostrat began as a research database supporting _macrostratigraphy_, a [novel approach](/about/approach) to quantifying the rock record at scale. Since then, the system has grown into a comprehensive platform for geologic data, an evolution which we continue with the [Version 2](/about/version-2) effort. Its development is centered at the Macrostrat lab at the University of Wisconsin–Madison.
 
 > [!cards]
 > - [Apps](/community/apps): The Rockd mobile app and other applications built with

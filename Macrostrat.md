@@ -3,11 +3,9 @@ permalink: index
 title: Documentation
 ---
 
-Macrostrat is a digital model of the Earth's crust: a database that links geologic
-maps, stratigraphic columns and a shared geologic vocabulary into one framework
-through space and time. It is developed by the Macrostrat lab at the University of
-Wisconsin–Madison together with a growing community of geologists and developers, and
-it underlies the [Rockd](https://rockd.org) mobile app and many other applications.
+These pages explain how Macrostrat's data are structured, how to use its services and
+interfaces, and how the platform is built. For what Macrostrat is and who develops it,
+see [About](/about).
 
 > [!cards]
 > - [[Maps]]: Geologic maps, and how they are ingested, harmonized and compiled.
@@ -19,7 +17,7 @@ it underlies the [Rockd](https://rockd.org) mobile app and many other applicatio
 
 ## Background
 
-- [Scientific approach](/about/scientific-approach): why Macrostrat exists and the science it supports
+- [Scientific approach](/about/approach): why Macrostrat exists and the science it supports
 - [Version 2](/about/version-2): what version 2 changed, and what comes next
 
 ## Other documentation

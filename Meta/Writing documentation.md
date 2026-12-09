@@ -134,6 +134,10 @@ decide whether to follow the link, and let the owning page do the rest.
   subjects. Each item is one or two sentences and a link to the page that owns it, and
   the index explains nothing the owning page explains. If the owning page lacks the
   fact, add it there, not to the index; if no page owns it, write that page.
+- **About and the documentation landing do different jobs.** *About* says what
+  Macrostrat is, who develops and funds it, and how to cite it, and links to the
+  interfaces and services. The documentation landing introduces the documentation, not
+  Macrostrat: one sentence on what the pages cover, a link to *About*, then the sections.
 - Links run from general to specific, never upward: an *About* page may link into
   *How Macrostrat works*, which may link into *Platform*; a pulled developer page
   never links to a vault page, so it stays valid in its own repository.
